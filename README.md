@@ -1,40 +1,25 @@
 # Hi, I'm Badr Aljerf 👋
 
-fullstack developer from Syria, building practical web and mobile experiences.
+Full-stack developer from Syria, building practical web and mobile experiences. I enjoy turning ideas into useful products and learning through collaborative projects.
 
-## Featured Project
+## Projects I'm proud of
 
 ### [Athar (أثر)](https://github.com/Badr-pixel-netizen/salamiyah-hackathon)
-
-A donation automation platform created for the Local Council of Salamiyah hackathon. Athar gives local councils transparent tools for campaigns, donations, spending records, beneficiary anonymity, and public accountability.
-
-[![Athar](https://raw.githubusercontent.com/Badr-pixel-netizen/salamiyah-hackathon/main/docs/brand/v2/athar-logo.svg)](https://github.com/Badr-pixel-netizen/salamiyah-hackathon)
+A donation transparency platform created for the Local Council of Salamiyah hackathon. It helps organize campaigns, donations, spending records, and public accountability.
 
 **My contribution:** Frontend development, donor registration, mobile restyling, and the final project presentation.
 
-**Stack:** Next.js 15 · React 19 · Tailwind CSS · NestJS · Prisma · PostgreSQL · React Native · Expo · TypeScript
+[Project README](https://github.com/Badr-pixel-netizen/salamiyah-hackathon#readme) · [Arabic demo walkthrough](https://github.com/Badr-pixel-netizen/salamiyah-hackathon/blob/main/DEMO.md)
 
-- [Project README](https://github.com/Badr-pixel-netizen/salamiyah-hackathon#readme)
-- [Arabic demo walkthrough](https://github.com/Badr-pixel-netizen/salamiyah-hackathon/blob/main/DEMO.md)
-- [Submission documents](https://github.com/Badr-pixel-netizen/salamiyah-hackathon/tree/main/docs/submission)
-- [Postman API collection](https://github.com/Badr-pixel-netizen/salamiyah-hackathon/tree/main/docs/postman)
+### [B4F Board](https://github.com/b4f-cohort8-salamiyah/b4f-board-final)
+A collaborative B4F Cohort 8 project: a full-stack project-management app built with Next.js, NestJS, and PostgreSQL. It brings together workspaces, issues, boards, sprints, and notifications. I’m proud to be learning through this real-world team project.
 
-## What Athar Includes
+## Tech interests
 
-- Campaign management by data-driven categories
-- Web and mobile donation workflows
-- Finance verification and official receipts
-- Public transparency for collections and spending
-- Arabic RTL and English interfaces
-- Light and dark themes
-- Expo donor mobile app
-
-## Tech Interests
-
-- Frontend architecture with Next.js and React
-- Responsive and bilingual interfaces
-- React Native and Expo applications
-- Clear documentation and polished demos
+- Next.js, React, and TypeScript
+- NestJS APIs and PostgreSQL
+- React Native and Expo
+- Accessible, responsive, bilingual interfaces
 
 ## Connect
 
