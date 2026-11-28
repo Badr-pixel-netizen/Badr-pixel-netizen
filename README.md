@@ -17,7 +17,7 @@ A collaborative B4F Cohort 8 project: a full-stack project-management app built 
 ## Training
 
 **B4F Bootcamp** — AKDN B4F Syria  
-Certificate · 5 months · 700 hours
+Certificate · aug - dec 2026 · 700 hours
 
 ## Tech interests
 
