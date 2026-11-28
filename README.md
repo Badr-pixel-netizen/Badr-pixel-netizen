@@ -14,6 +14,11 @@ A donation transparency platform created for the Local Council of Salamiyah hack
 ### [B4F Board](https://github.com/b4f-cohort8-salamiyah/b4f-board-final)
 A collaborative B4F Cohort 8 project: a full-stack project-management app built with Next.js, NestJS, and PostgreSQL. It brings together workspaces, issues, boards, sprints, and notifications. I’m proud to be learning through this real-world team project.
 
+## Training
+
+**B4F Bootcamp** — AKDN B4F Syria  
+Certificate · 5 months · 700 hours
+
 ## Tech interests
 
 - Next.js, React, and TypeScript
