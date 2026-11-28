@@ -1,6 +1,6 @@
 # Hi, I'm Badr Aljerf 👋
 
-Frontend developer and hackathon team member from Syria, building practical web and mobile experiences.
+fullstack developer from Syria, building practical web and mobile experiences.
 
 ## Featured Project
 
